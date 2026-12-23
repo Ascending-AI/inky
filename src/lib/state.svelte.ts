@@ -1,4 +1,4 @@
-import { fileManager, slashed } from "$lib/platform";
+import { fileManager, isLinux, slashed } from "$lib/platform";
 import { convertFileSrc, invoke } from "@tauri-apps/api/core";
 import { listen } from "@tauri-apps/api/event";
 import { homeDir } from "@tauri-apps/api/path";
@@ -1163,6 +1163,10 @@ class AppState {
   }
 
   async checkForUpdates(manual: boolean) {
+    if (isLinux) {
+      if (manual) toast.info("Update Inky with APT or install a newer .deb package.");
+      return;
+    }
     try {
       const update = await check();
       if (update) {

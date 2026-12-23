@@ -1,6 +1,6 @@
 # Inky 🖋️
 
-A small, pleasant app for macOS and Windows for reading and writing Markdown.
+A small, pleasant app for macOS, Windows and Ubuntu for reading and writing Markdown.
 It's built for long documents (including the long research reports AI agents
 write) and lets those agents work in your library directly through a built-in
 MCP server.
@@ -22,6 +22,7 @@ database, no account, and nothing leaves your computer.
 
 Download Inky from <https://inky.ascending.ai>.
 
+- **Ubuntu 26.04:** [Build and install the .deb or configure APT](docs/ubuntu.md).
 - **macOS:** drag it into Applications. It needs an Apple-silicon Mac. The app
   is signed and notarized by Apple, so it opens like any other.
 - **Windows** (10 or later, 64-bit): run `Inky-setup.exe`. It installs for
@@ -29,7 +30,7 @@ Download Inky from <https://inky.ascending.ai>.
   the first time Windows says it protected your PC: choose **More info**, then
   **Run anyway**.
 
-Inky checks for updates on launch and from **Inky → Check for Updates…**
+On macOS and Windows, Inky checks for updates on launch and from **Inky → Check for Updates…**
 (Windows: **Help → Check for Updates…**).
 
 ## Features

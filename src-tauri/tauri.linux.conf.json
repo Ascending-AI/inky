@@ -1,0 +1,16 @@
+{
+  "bundle": {
+    "targets": ["deb"],
+    "createUpdaterArtifacts": false
+  },
+  "app": {
+    "windows": [{
+      "title": "Inky",
+      "width": 1280,
+      "height": 840,
+      "minWidth": 720,
+      "minHeight": 480,
+      "dragDropEnabled": false
+    }]
+  }
+}
