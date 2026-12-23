@@ -7,6 +7,7 @@ const ua = typeof navigator === "undefined" ? "" : navigator.userAgent;
 
 export const isMac = /Macintosh|Mac OS X/.test(ua);
 export const isWindows = /Windows/.test(ua);
+export const isLinux = /Linux/.test(ua);
 
 /** The shortcut modifier is down: ⌘ on macOS, Ctrl elsewhere. */
 export function modKey(e: KeyboardEvent | MouseEvent): boolean {
@@ -30,7 +31,7 @@ export function shortcut(mac: string, forMac = isMac): string {
 export const modClick = isMac ? "⌘-click" : "Ctrl+click";
 
 /** "Finder" or "File Explorer", for "Show in …" labels. */
-export const fileManager = isMac ? "Finder" : "File Explorer";
+export const fileManager = isMac ? "Finder" : isLinux ? "File Manager" : "File Explorer";
 
 /** An OS path with `/` separators (what the backend sends and the UI expects). */
 export function slashed(path: string): string {
